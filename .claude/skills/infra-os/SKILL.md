@@ -27,9 +27,10 @@ Then ask/confirm with the user which mode: **learn/discuss**, **plan**, or **do 
 
 ## 3. Dev VM
 - `ssh infra-vm` (key auth, alias in ~/.ssh/config; 192.168.122.10, user sayuru, Debian 13).
-  Specs 2 vCPU / 4 GB / 28 GB. sudo needs a password unless item #2 decided otherwise — ask the user.
+  Specs 2 vCPU / 4 GB / 28 GB. Passwordless sudo for sayuru is enabled (`sudo -n` works).
 - libvirt domain: `"Infra OS dev"`. Before risky VM changes, snapshot:
   `virsh -c qemu:///system snapshot-create-as "Infra OS dev" <name> "<desc>"`
+  Snapshots: clean-debian13 (fresh OS), dev-access (+key, +nopasswd sudo).
   Revert: `virsh -c qemu:///system snapshot-revert "Infra OS dev" <name>`. Record snapshot name in checkpoint `--vm`.
 - Keep VM setup scripts in `vm/` in the repo (reproducible), not only ad-hoc commands.
 

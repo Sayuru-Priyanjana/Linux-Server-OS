@@ -15,18 +15,18 @@
    "title": "Decide: passwordless sudo on dev VM for agents (or keep password)",
    "phase": "P0",
    "owner": "me",
-   "status": "todo",
-   "notes": "",
-   "updated": "2026-12-13 17:47"
+   "status": "done",
+   "notes": "[2026-12-13 18:05] Decided: passwordless sudo. /etc/sudoers.d/90-sayuru-nopasswd. Script vm/01-dev-access.sh",
+   "updated": "2026-12-13 18:05"
   },
   {
    "id": 3,
    "title": "Baseline VM snapshot 'clean-debian13' (libvirt)",
    "phase": "P0",
    "owner": "claude",
-   "status": "todo",
-   "notes": "",
-   "updated": "2026-12-13 17:47"
+   "status": "done",
+   "notes": "[2026-12-13 18:05] Snapshots: clean-debian13, dev-access (after sudo change)",
+   "updated": "2026-12-13 18:05"
   },
   {
    "id": 4,
@@ -227,6 +227,12 @@
    "next": "Take baseline VM snapshot (#3), measure plain Debian footprint (#4), start RAUC vs OSTree study (#7)",
    "git": "9a3983fadc2883bc611f487f91f87ba0d41b3d36",
    "vm": ""
+  },
+  {
+   "ts": "2026-12-13 18:05",
+   "who": "claude",
+   "kind": "log",
+   "text": "VM: snapshots clean-debian13 + dev-access; passwordless sudo enabled"
   }
  ]
 }

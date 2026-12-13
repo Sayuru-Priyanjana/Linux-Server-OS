@@ -272,6 +272,15 @@
    "who": "claude",
    "kind": "log",
    "text": "Added docs/HOW-TO.md user guide and ./board launcher"
+  },
+  {
+   "ts": "2026-12-13 18:20",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "HOW-TO guide added",
+   "next": "Measure plain Debian footprint (#4), then RAUC vs OSTree study (#7)",
+   "git": "da4a93d68d80b2ffb901b057075c56a6d630825f",
+   "vm": "dev-access"
   }
  ]
 }

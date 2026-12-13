@@ -43,6 +43,7 @@ The user runs `./learn` (= `claude --agent mentor`) in parallel for discussion. 
 1. Update item statuses/notes.
 2. Update `docs/PROJECT-RECORD.md` if any environment, access/key, snapshot, backup, decision or tool changed
    (+ one line in its Change history). Never write secrets there, only their location.
+   If tooling or workflow changed (board, mentor, skill, launchers), update `docs/HOW-TO.md` too.
 3. `git add -A && git commit -m "<what changed>"` (local repo; commit freely, never push unless asked).
 4. `python3 pm/pm.py checkpoint "<1-line what was done>" --next "<exact next step>" [--vm <snapshot>]`
 5. Tell the user: done, next step, and that a new session can resume with "continue".

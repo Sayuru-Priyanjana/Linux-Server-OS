@@ -257,6 +257,21 @@
    "who": "claude",
    "kind": "log",
    "text": "Added mentor agent (./learn) and docs/PROJECT-RECORD.md"
+  },
+  {
+   "ts": "2026-12-13 18:11",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "Mentor agent + project record added",
+   "next": "Measure plain Debian footprint (#4), then RAUC vs OSTree study (#7, good first mentor topic)",
+   "git": "2c11029abf7b229840d9bad88d3772e3cdb86bc0",
+   "vm": "dev-access"
+  },
+  {
+   "ts": "2026-12-13 18:20",
+   "who": "claude",
+   "kind": "log",
+   "text": "Added docs/HOW-TO.md user guide and ./board launcher"
   }
  ]
 }

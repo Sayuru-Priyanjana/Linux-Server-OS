@@ -58,7 +58,8 @@ Formal ADRs: `docs/adr/`. Drafts from mentor sessions: `notes/adr-drafts/`.
 
 | Tool | Location | Use |
 |---|---|---|
-| PM board | `pm/pm.py`, data `pm/board.json` | `python3 pm/pm.py serve` → http://127.0.0.1:8765. Claude: `pm.py brief` |
+| User guide | `docs/HOW-TO.md` | How to open the board and mentor, how sessions resume |
+| PM board | `pm/pm.py`, data `pm/board.json`, launcher `./board` | `./board` or `python3 pm/pm.py serve` → http://127.0.0.1:8765. Claude: `pm.py brief` |
 | Main dev workflow | `.claude/skills/infra-os/SKILL.md` | Session start, breakpoints, checkpoints |
 | Mentor (learning) agent | `.claude/agents/mentor.md`, launcher `./learn` | Separate session for discussion; read-only, writes `notes/` |
 | Learning notes | `notes/` | Written by mentor or user |
@@ -69,6 +70,7 @@ Formal ADRs: `docs/adr/`. Drafts from mentor sessions: `notes/adr-drafts/`.
 
 Newest first. One line per meaningful change.
 
+- 2026-12-13: Added user guide `docs/HOW-TO.md` and `./board` launcher.
 - 2026-12-13: Added mentor agent (`./learn`) and this project record.
 - 2026-12-13: VM snapshots `clean-debian13` and `dev-access`; passwordless sudo on the VM.
 - 2026-12-13: Dedicated SSH key `~/.ssh/infra_os_vm` + alias `infra-vm`; key installed on the VM.

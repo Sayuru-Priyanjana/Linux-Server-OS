@@ -281,6 +281,15 @@
    "next": "Measure plain Debian footprint (#4), then RAUC vs OSTree study (#7)",
    "git": "da4a93d68d80b2ffb901b057075c56a6d630825f",
    "vm": "dev-access"
+  },
+  {
+   "ts": "2026-12-13 18:25",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "Session 1 done: PM board, infra-os skill, mentor agent, PROJECT-RECORD, HOW-TO, VM key+sudo+snapshots",
+   "next": "Measure plain Debian 13 footprint on VM (#4) and record it; then RAUC vs OSTree study (#7) via ./learn",
+   "git": "519c411a29b4efe1ca03cef0c8a7a948f7d2a7b5",
+   "vm": "dev-access"
   }
  ]
 }

@@ -16,6 +16,11 @@ grep the section you need (`grep -n "## " docs/*.md` for headings).
 
 Then ask/confirm with the user which mode: **learn/discuss**, **plan**, or **do task #N**.
 
+## Mentor sessions (separate learning agent)
+The user runs `./learn` (= `claude --agent mentor`) in parallel for discussion. It writes only `notes/`,
+`notes/adr-drafts/`, backlog ideas (`@me`, "from mentor") and log lines. At session start, if brief shows new
+`notes/adr-drafts/*`, offer to promote them to `docs/adr/` and update PROJECT-RECORD decisions.
+
 ## 2. During work
 - Move items: `pm.py mv N doing` when starting, `done` when finished, `blocked` + `note` if stuck.
 - New idea or scope creep → `pm.py add "..." -p P2` (backlog), don't do it now. MVP scope is fixed.
@@ -36,9 +41,11 @@ Then ask/confirm with the user which mode: **learn/discuss**, **plan**, or **do 
 
 ## 4. Breakpoint / end of session (when task done, context getting long, or user says wrap up)
 1. Update item statuses/notes.
-2. `git add -A && git commit -m "<what changed>"` (local repo; commit freely, never push unless asked).
-3. `python3 pm/pm.py checkpoint "<1-line what was done>" --next "<exact next step>" [--vm <snapshot>]`
-4. Tell the user: done, next step, and that a new session can resume with "continue".
+2. Update `docs/PROJECT-RECORD.md` if any environment, access/key, snapshot, backup, decision or tool changed
+   (+ one line in its Change history). Never write secrets there, only their location.
+3. `git add -A && git commit -m "<what changed>"` (local repo; commit freely, never push unless asked).
+4. `python3 pm/pm.py checkpoint "<1-line what was done>" --next "<exact next step>" [--vm <snapshot>]`
+5. Tell the user: done, next step, and that a new session can resume with "continue".
 
 Keep checkpoints specific enough that a fresh session with zero chat history can continue.
 

@@ -1,5 +1,5 @@
 {
- "next_id": 24,
+ "next_id": 25,
  "items": [
   {
    "id": 1,
@@ -207,6 +207,15 @@
    "status": "backlog",
    "notes": "",
    "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 24,
+   "title": "Off-host backup of project repo (private git remote or copy to another disk)",
+   "phase": "P0",
+   "owner": "me",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 18:11"
   }
  ],
  "log": [
@@ -233,6 +242,21 @@
    "who": "claude",
    "kind": "log",
    "text": "VM: snapshots clean-debian13 + dev-access; passwordless sudo enabled"
+  },
+  {
+   "ts": "2026-12-13 18:05",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "VM snapshots taken; passwordless sudo on",
+   "next": "Measure plain Debian footprint (#4), then RAUC vs OSTree study (#7)",
+   "git": "1109fe32b5910d6c64503a3780d1d39775b30cd4",
+   "vm": "dev-access"
+  },
+  {
+   "ts": "2026-12-13 18:11",
+   "who": "claude",
+   "kind": "log",
+   "text": "Added mentor agent (./learn) and docs/PROJECT-RECORD.md"
   }
  ]
 }

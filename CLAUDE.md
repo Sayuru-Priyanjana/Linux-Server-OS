@@ -7,4 +7,6 @@ Current focus: Phase 0 (Foundation) → Phase 1 (MVP).
 
 - PM: `pm/pm.py` (CLI + web board), data `pm/board.json`. Decisions: `docs/adr/`. Learning notes: `notes/`. VM scripts: `vm/`.
 - Dev VM: `ssh infra-vm` (Debian 13, libvirt domain "Infra OS dev").
+- Where everything is (VM, keys, snapshots, backups, decisions): `docs/PROJECT-RECORD.md`. Keep it updated.
+- Learning/discussion: separate mentor session `./learn` (read-only agent, `.claude/agents/mentor.md`).
 - Never store passwords/secrets in the repo.

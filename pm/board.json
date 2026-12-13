@@ -1,0 +1,223 @@
+{
+ "next_id": 24,
+ "items": [
+  {
+   "id": 1,
+   "title": "Dev VM access: SSH key + host alias infra-vm",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "done",
+   "notes": "Key ~/.ssh/infra_os_vm, alias infra-vm. Debian 13.8, 2vCPU/4GB/28GB.",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 2,
+   "title": "Decide: passwordless sudo on dev VM for agents (or keep password)",
+   "phase": "P0",
+   "owner": "me",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 3,
+   "title": "Baseline VM snapshot 'clean-debian13' (libvirt)",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 4,
+   "title": "Measure baseline footprint of plain Debian 13 (RAM/disk/services)",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 5,
+   "title": "Choose 2-3 pilot environments",
+   "phase": "P0",
+   "owner": "me",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 6,
+   "title": "ADR-001: Base = Debian 13, k3s only, x86_64 first",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 7,
+   "title": "Learn + compare: RAUC A/B vs OSTree (study session)",
+   "phase": "P0",
+   "owner": "me",
+   "status": "todo",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 8,
+   "title": "ADR-002: Immutable update method (RAUC vs OSTree)",
+   "phase": "P0",
+   "owner": "me",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 9,
+   "title": "PoC: prove chosen update method on one VM (update + rollback)",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 10,
+   "title": "Write capability contracts: metrics, logs, ingress, gitops, backup, secrets, policy",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 11,
+   "title": "Set footprint budget + measurement script (idle RAM/disk)",
+   "phase": "P0",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 12,
+   "title": "Image build pipeline: reproducible image (mkosi/debos?)",
+   "phase": "P0",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 13,
+   "title": "Image signing with cosign",
+   "phase": "P0",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 14,
+   "title": "CI test lab on VMs (boot + smoke test image)",
+   "phase": "P0",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 15,
+   "title": "Decide open questions: GitOps (Flux/Argo), CI runner, Helm vs own OCI format, name+licence",
+   "phase": "P0",
+   "owner": "me",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 16,
+   "title": "GATE P0: signed bootable image builds in CI, ADRs written, pilots chosen",
+   "phase": "P0",
+   "owner": "me",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 17,
+   "title": "OS image: read-only root, A/B + auto rollback, CIS hardening, ISO+qcow2",
+   "phase": "P1",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 18,
+   "title": "k3s preconfigured: single node + 3-node HA, one-command join",
+   "phase": "P1",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 19,
+   "title": "CLI: install/status/upgrade/backup/restore/node add",
+   "phase": "P1",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 20,
+   "title": "Core modules: metrics+logs, ingress+TLS, GitOps behind contracts",
+   "phase": "P1",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 21,
+   "title": "Backup/DR v1: etcd snapshots, volume backup to MinIO, restore",
+   "phase": "P1",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 22,
+   "title": "Air-gap: offline bundle + local registry",
+   "phase": "P1",
+   "owner": "agent",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  },
+  {
+   "id": 23,
+   "title": "Hardening: disable SSH password auth on VMs (keys only)",
+   "phase": "P1",
+   "owner": "claude",
+   "status": "backlog",
+   "notes": "",
+   "updated": "2026-12-13 17:47"
+  }
+ ],
+ "log": [
+  {
+   "ts": "2026-12-13 17:47",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "Project bootstrapped: PM tool, skill, VM key access, backlog seeded from roadmap",
+   "next": "Take baseline VM snapshot, measure plain Debian footprint, start RAUC vs OSTree study",
+   "git": "",
+   "vm": ""
+  }
+ ]
+}

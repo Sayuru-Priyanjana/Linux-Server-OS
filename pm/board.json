@@ -299,6 +299,12 @@
    "next": "Measure plain Debian 13 footprint on VM (#4) and record it; then RAUC vs OSTree study (#7) via ./learn",
    "git": "57b5c028c3764ae77d40443a0fedd5f0efb5daf6",
    "vm": "dev-access"
+  },
+  {
+   "ts": "2026-12-13 18:31",
+   "who": "me",
+   "kind": "log",
+   "text": "connect to github repo @me"
   }
  ]
 }

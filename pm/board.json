@@ -218,6 +218,15 @@
    "next": "Take baseline VM snapshot, measure plain Debian footprint, start RAUC vs OSTree study",
    "git": "",
    "vm": ""
+  },
+  {
+   "ts": "2026-12-13 17:48",
+   "who": "claude",
+   "kind": "checkpoint",
+   "text": "Bootstrap committed (git repo initialised)",
+   "next": "Take baseline VM snapshot (#3), measure plain Debian footprint (#4), start RAUC vs OSTree study (#7)",
+   "git": "9a3983fadc2883bc611f487f91f87ba0d41b3d36",
+   "vm": ""
   }
  ]
 }

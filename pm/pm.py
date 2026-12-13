@@ -84,15 +84,16 @@ def cmd_brief(d, a):
             for it in changed:
                 print("  " + fmt(it))
         if last.get("git"):
-            diff = git("diff", "--stat", last["git"])
-            committed = git("log", "--oneline", f"{last['git']}..HEAD")
+            ex = ["--", ".", ":!pm/board.json"]  # board changes are already shown above
+            diff = git("diff", "--stat", last["git"], *ex)
+            committed = git("log", "--oneline", f"{last['git']}..HEAD", *ex)
             if committed:
                 print("COMMITS SINCE:\n  " + committed.replace("\n", "\n  "))
             if diff:
                 print("FILES CHANGED SINCE (git diff --stat):\n  " + diff.replace("\n", "\n  "))
     else:
         print("No checkpoint yet.")
-    unt = git("status", "--short")
+    unt = git("status", "--short", "--", ".", ":!pm/board.json")
     if unt:
         print("UNCOMMITTED:\n  " + unt.replace("\n", "\n  "))
     act = [it for it in d["items"] if it["status"] in ("doing", "blocked")]
